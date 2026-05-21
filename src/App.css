@@ -1,0 +1,67 @@
+/* 1. Global Reset: Remove the default Vite layout settings */
+html, body, #root {
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100vw !important;
+  min-height: 100vh !important;
+  box-sizing: border-box;
+}
+
+/* 2. Centering on the screen: Fixed position locks it to full screen view */
+.clock-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed; /* Crucial: Forces the container to cover the entire window */
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(to bottom, #4489dd, #225cc2);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 3. Clock Card Styling */
+
+.clock-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  padding: 4rem 5rem; /* Generous breathing room */
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  text-align: center;
+  color: #ffffff;
+}
+
+h1 {
+  font-size: 1.4rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 0 0 1.5rem 0;
+  opacity: 0.9;
+  color: #ffffff !important;
+}
+
+/* Time Display */
+
+.time-display {
+  font-size: 5rem;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1;
+  text-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+  letter-spacing: -1px;
+  color: #ffffff !important;
+}
+
+/* Clear separation for the full calendar date */
+.date-display {
+  font-size: 1.25rem;
+  font-weight: 300;
+  margin: 1.5rem 0 0 0;
+  opacity: 0.85;
+  display: block;
+  color: #ffffff !important;
+}
