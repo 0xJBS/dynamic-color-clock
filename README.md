@@ -11,5 +11,5 @@ Vibrant gradient backdrop UI matching modern CSS best practices.
 
 1. **Clone the repository:**
    ```bash
-   git clone <https://github.com/0xJBS/dynamic-color-clock.git>
+   git clone https://github.com/0xJBS/dynamic-color-clock.git
    cd dynamic-color-clock
